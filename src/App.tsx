@@ -1,5 +1,9 @@
 export default function App() {
   return (
-    <div>App</div>
+    <div className="container">
+      <p>
+        New Database
+      </p>
+    </div>
   )
 }
