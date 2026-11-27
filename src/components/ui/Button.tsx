@@ -1,11 +1,12 @@
-import React from 'react'
+import React from "react";
 
-const Button = ({children}: {children: React.ReactNode}) => {
-  return (
-    <button type="button">
-      {children}
-    </button>
-  )
-}
+type ButtonProps = {
+  children: React.ReactNode;
+  className?: string;
+};
 
-export default Button
+const Button = ({ children, className }: ButtonProps) => {
+  return <button type="button" className={className}>{children}</button>;
+};
+
+export default Button;

@@ -9,10 +9,15 @@ export default defineConfig({
   //   // Remove this `apply` property to enable devtools for build as well
   //   apply: 'serve',
   // },
+  server: {
+    watch: {
+      ignored: ["**/src-tauri/**"]
+    }
+  },
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "./src")
+      "@": path.resolve(import.meta.dirname, "./src")
     }
   }
 })
