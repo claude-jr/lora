@@ -4,9 +4,13 @@ import { Button } from "./ui/button";
 const CreateDatabaseModal = () => {
   return (
     <div className="modal w-full h-full backdrop-blur-2xl absolute top-0 left-0 rounded-md flex items-center justify-center">
-      <div className="card shadow-xl shadow-neutral-950/90 bg-neutral-900/70 border border-neutral-700/70 rounded-xl p-6 pb-5 flex flex-col gap-5">
+      <div className="card w-110 shadow-xl shadow-neutral-950/90 bg-neutral-900/60 border border-neutral-700/70 rounded-xl p-6 pb-5 flex flex-col gap-5">
         <div className="flex justify-end ">
-          <Button variant="ghost" size="icon" className="cursor-pointer text-neutral-400/80">
+          <Button
+            variant="ghost"
+            size="icon"
+            className="cursor-pointer text-neutral-400/80"
+          >
             <XIcon />
           </Button>
         </div>
@@ -22,7 +26,7 @@ const CreateDatabaseModal = () => {
               name=""
               id=""
               placeholder="Enter database name (max. 10)"
-              className="p-2 px-3 w-100 border border-neutral-700 rounded-lg text-sm text-neutral-300 bg-neutral-800/50"
+              className="p-2 px-3 border border-neutral-700 rounded-lg text-sm text-neutral-300 bg-neutral-800/50"
             />
           </div>
           <div className="flex flex-col gap-1">
@@ -37,7 +41,7 @@ const CreateDatabaseModal = () => {
               name=""
               id=""
               placeholder="Enter description (max. 30)"
-              className="p-2 px-3 w-100 border border-neutral-700 rounded-lg text-sm text-neutral-300 bg-neutral-800/50 "
+              className="p-2 px-3 border border-neutral-700 rounded-lg text-sm text-neutral-300 bg-neutral-800/50 "
             />
           </div>
         </div>
@@ -45,7 +49,7 @@ const CreateDatabaseModal = () => {
           <Button variant="outline" className="cursor-pointer text-foreground py-4">
             Cancel
           </Button>
-          <Button className="cursor-pointer bg-emerald-800 hover:bg-emerald-900 text-foreground py-4">
+          <Button className="cursor-pointer bg-emerald-800 hover:bg-emerald-900 focus:bg-emerald-900 focus-visible:ring-emerald-900  text-foreground py-4">
             Create Database
           </Button>
         </div>
