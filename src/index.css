@@ -9,6 +9,18 @@
   box-sizing: border-box;
 }
 
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(38, 38, 38, 0.533);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(38, 38, 38);
+
+}
+
 :root {
   font: 18px/145% var(--font-sans);
   user-select: none;
@@ -158,5 +170,6 @@ body {
   width: 100vw;
   height: 100vh;
   position: relative;
+  overflow: hidden; /* solves ms-edge default overscroll behavior */
 }
 
